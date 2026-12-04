@@ -45,21 +45,13 @@ Berdasarkan audit di notebook:
 **Prasyarat:** Python 3.12 (notebook dijalankan dengan Python 3.12.10) dan koneksi internet untuk mengunduh dataset.
 
 1. Buka terminal di folder repositori.
-2. (Disarankan) buat dan aktifkan virtual environment:
-
-   ```bash
-   python -m venv .venv
-   .venv\Scripts\activate        # Windows
-   # source .venv/bin/activate   # macOS/Linux
-   ```
-
-3. Instal dependensi:
+2. Instal dependensi:
 
    ```bash
    pip install numpy pandas opencv-python matplotlib scikit-learn scikit-image joblib tqdm kagglehub jupyter
    ```
 
-4. Jalankan Jupyter:
+3. Jalankan Jupyter:
 
    ```bash
    jupyter notebook
@@ -67,10 +59,10 @@ Berdasarkan audit di notebook:
 
    atau `jupyter lab`.
 
-5. Buka `eksperimen_pcd_.ipynb`, lalu jalankan sel **berurutan dari atas ke bawah**.
-6. Pada bagian 2 (sel pemuatan dataset), notebook akan mengunduh dataset melalui `kagglehub` (butuh koneksi internet).
-7. Folder `results/` dibuat otomatis. Di dalamnya terdapat `hasil_baseline.csv`, `knn_pemilihan_k.csv`, `rekap_metrik_lengkap.csv`, `prediksi_per_citra.csv`, `split_data.csv`, serta folder `utama/` untuk hasil eksperimen fitur (CSV, NPY, dan PNG). Jika `QUICK_MODE = True`, output masuk ke `results_quick/`.
-8. Folder `results/`, `results_quick/`, `.ipynb_checkpoints/`, dan file `*.zip` sudah diabaikan oleh `.gitignore`; jangan diunggah ke GitHub.
+4. Buka `eksperimen_pcd_.ipynb`, lalu jalankan sel **berurutan dari atas ke bawah**.
+5. Pada bagian 2 (sel pemuatan dataset), notebook akan mengunduh dataset melalui `kagglehub` (butuh koneksi internet).
+6. Folder `results/` dibuat otomatis. Di dalamnya terdapat `hasil_baseline.csv`, `knn_pemilihan_k.csv`, `rekap_metrik_lengkap.csv`, `prediksi_per_citra.csv`, `split_data.csv`, serta folder `utama/` untuk hasil eksperimen fitur (CSV, NPY, dan PNG). Jika `QUICK_MODE = True`, output masuk ke `results_quick/`.
+7. Folder `results/`, `results_quick/`, `.ipynb_checkpoints/`, dan file `*.zip` sudah diabaikan oleh `.gitignore`; jangan diunggah ke GitHub.
 
 > Catatan runtime: pada contoh output notebook, training SVM baseline 256px color memerlukan 2.488,6 detik. Waktu aktual bergantung pada perangkat.
 
